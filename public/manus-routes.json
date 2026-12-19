@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Jefferson Libradilla Blog" },
+    { "path": "/about", "title": "About me — Jefferson Libradilla Blog" },
+    { "path": "/cv", "title": "My CV — Jefferson Libradilla Blog" },
+    { "path": "/company", "title": "My company — Jefferson Libradilla Blog" },
+    { "path": "/entries", "title": "Entries — Jefferson Libradilla Blog" },
+    { "path": "/checklist", "title": "Checklist — Jefferson Libradilla Blog" },
+    { "path": "/next", "title": "Next — Jefferson Libradilla Blog" },
+    { "path": "/contact", "title": "Contact — Jefferson Libradilla Blog" }
+  ]
+}
