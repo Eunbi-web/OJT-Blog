@@ -9,7 +9,7 @@
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=Shrikhand&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script src="/app.js" defer></script>
 </head>
@@ -18,10 +18,11 @@
   <header class="topbar" id="top">
     <a class="brand" href="index.html" aria-label="Jefferson Libradilla Blog, home">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
-      <span class="brand-copy"><strong>JEFFERSON LIBRADILLA</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
+      <span class="brand-copy"><strong>Jefferson Libradilla</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+    <nav class="main-nav pill-nav" id="site-nav" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
       <a href="index.html">Home</a>
       <a href="about.html">About me</a>
       <a href="cv.html">My CV</a>
@@ -31,7 +32,10 @@
       <a href="next.html">Next</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="nav-cta" href="checklist.html"><span class="nav-cta-dot"></span> Prep checklist</a>
+    <a class="user-chip" href="about.html" aria-label="About Jefferson Libradilla">
+      <span class="user-avatar" aria-hidden="true">JL</span>
+      <span class="user-meta"><small>BSIT · Year 4</small><b>Jefferson</b></span>
+    </a>
   </header>
 
   <main id="main">
@@ -40,8 +44,10 @@
         <p class="kicker"><span class="kicker-line"></span> 04 — MY COMPANY</p>
         <h1 id="company-title">Where I’ll train:<br /><em>DEPDev RO IX.</em></h1>
         <p class="page-hero-intro">I’ll be training at the Department of Economy, Planning, and Development (DEPDev) Regional Office IX, formerly the National Economic and Development Authority (NEDA). I’m looking forward to seeing how a public office uses technology every day.</p>
+        <div class="clipart-ribbon" aria-hidden="true"><img src="/assets/cliparts/building.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/pin.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/compass.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/briefcase.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/flag.svg" alt="" width="40" height="40" loading="lazy" /></div>
       </div>
       <aside class="page-hero-card">
+        <img class="clipart-badge" src="/assets/cliparts/building.svg" alt="" aria-hidden="true" />
         <span class="status-label"><span class="pulse-dot"></span> HOST AGENCY</span>
         <div class="agency-id"><img class="agency-logo" src="/images/depdev-logo.png" alt="DEPDev logo" /><strong>DEPDev Regional Office IX</strong></div>
         <p>Formerly NEDA · Philippine government agency<br />Expected start: <b>04 January 2027</b></p>
@@ -50,7 +56,7 @@
 
     <section class="section-wrap section-space" aria-labelledby="placement-title">
       <div class="section-heading">
-        <div><p class="section-kicker">HOST AGENCY DETAILS</p><h2 id="placement-title">The office<br /><em>at a glance.</em></h2></div>
+        <div><p class="section-kicker">HOST AGENCY DETAILS</p><h2 id="placement-title">The office<br /><em>at a glance.</em></h2><img class="heading-clipart" src="/assets/cliparts/building.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">The agency is confirmed. Department, supervisor, and specific role details will be added once they’re finalized.</p>
       </div>
       <div class="info-grid">
@@ -89,7 +95,7 @@
       
       <section class="company-gallery" aria-labelledby="gallery-title">
         <div class="section-heading">
-          <div><p class="section-kicker">THE AGENCY IN VIEW</p><h2 id="gallery-title">DEPDev IX,<br /><em>in photos.</em></h2></div>
+          <div><p class="section-kicker">THE AGENCY IN VIEW</p><h2 id="gallery-title">DEPDev IX,<br /><em>in photos.</em></h2><img class="heading-clipart" src="/assets/cliparts/pin.svg" alt="" aria-hidden="true" /></div>
           <p class="section-aside">Official imagery from the DEPDev Region IX website, showing the agency’s home and activities in Pagadian City.</p>
         </div>
         <div class="company-photo-grid">
@@ -119,7 +125,7 @@
 
       <div class="prose-card company-about">
         <p class="section-kicker">ABOUT THE AGENCY</p>
-        <h2>Company background and <em>workplace.</em></h2>
+        <h2>Company background and <em>workplace.</em></h2><img class="heading-clipart" src="/assets/cliparts/flag.svg" alt="" aria-hidden="true" />
         <p>DEPDev, formerly NEDA, is a Philippine government agency that helps plan and guide the country’s economic development. It works on programs and policies aimed at improving the economy and creating better opportunities for Filipinos.</p>
         <p>For me, DEPDev is an important institution because its work contributes to the country’s development. It’s also a workplace where employees must be responsible, professional, and cooperative. Being part of this environment will let me see how people work together, handle their responsibilities, and serve the public.</p>
         <p>As an IT student, I see this OJT as a chance to learn new things and apply what I’ve learned in school. I’m interested in how computers, software, and other technologies support the daily operations of the office, and I look forward to improving my skills and learning from the employees.</p>
@@ -138,6 +144,7 @@
   </main>
 
   <footer class="footer">
+    <div class="footer-art" aria-hidden="true"><img src="/assets/cliparts/chip.svg" alt="" width="34" height="34" /><img src="/assets/cliparts/spark.svg" alt="" width="26" height="26" /><img src="/assets/cliparts/code.svg" alt="" width="30" height="30" /></div>
     <a class="footer-brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
       <span><strong>JEFFERSON LIBRADILLA BLOG</strong><small>BSIT · FIELD NOTES 2026—27</small></span>

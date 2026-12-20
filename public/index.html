@@ -9,7 +9,7 @@
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=Shrikhand&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script src="/app.js" defer></script>
 </head>
@@ -18,10 +18,11 @@
   <header class="topbar" id="top">
     <a class="brand" href="index.html" aria-label="Jefferson Libradilla Blog, home">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
-      <span class="brand-copy"><strong>JEFFERSON LIBRADILLA</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
+      <span class="brand-copy"><strong>Jefferson Libradilla</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+    <nav class="main-nav pill-nav" id="site-nav" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
       <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="about.html">About me</a>
       <a href="cv.html">My CV</a>
@@ -31,7 +32,10 @@
       <a href="next.html">Next</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="nav-cta" href="checklist.html"><span class="nav-cta-dot"></span> Prep checklist</a>
+    <a class="user-chip" href="about.html" aria-label="About Jefferson Libradilla">
+      <span class="user-avatar" aria-hidden="true">JL</span>
+      <span class="user-meta"><small>BSIT · Year 4</small><b>Jefferson</b></span>
+    </a>
   </header>
 
   <main id="main">
@@ -49,6 +53,7 @@
           <span class="hero-location"><span class="location-pin" aria-hidden="true">●</span> Pagadian City, Philippines</span>
         </div>
         <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span><span>One honest update at a time.<br /><b>Host agency confirmed: DEPDev RO IX.</b></span></div>
+        <div class="clipart-ribbon" aria-hidden="true"><img src="/assets/cliparts/spark.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/laptop.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/compass.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/rocket.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/code.svg" alt="" width="40" height="40" loading="lazy" /></div>
       </div>
       <div class="hero-visual">
         <figure class="cover-photo">
@@ -57,6 +62,7 @@
           <figcaption class="cover-caption"><span class="caption-mark" aria-hidden="true">↗</span><span>From classroom<br />to practice.</span></figcaption>
         </figure>
         <div class="status-card" aria-label="Practicum status: assigned to DEPDev Regional Office IX">
+          <img class="clipart-badge" src="/assets/cliparts/compass.svg" alt="" aria-hidden="true" />
           <span class="status-label"><span class="pulse-dot"></span> HOST AGENCY</span>
           <strong>DEPDev RO IX.</strong>
           <span>Expected start · <b>04 JAN 2027</b></span>
@@ -72,7 +78,7 @@
 
     <section class="section-wrap section-space" aria-labelledby="explore-title">
       <div class="section-heading">
-        <div><p class="section-kicker">EXPLORE THE BLOG</p><h2 id="explore-title">Every part of the<br /><em>journey, in its place.</em></h2></div>
+        <div><p class="section-kicker">EXPLORE THE BLOG</p><h2 id="explore-title">Every part of the<br /><em>journey, in its place.</em></h2><img class="heading-clipart" src="/assets/cliparts/rocket.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">Each section has its own page. Start with a short introduction, check the CV, or jump straight to the weekly records.</p>
       </div>
       <div class="link-grid">
@@ -88,6 +94,7 @@
   </main>
 
   <footer class="footer">
+    <div class="footer-art" aria-hidden="true"><img src="/assets/cliparts/chip.svg" alt="" width="34" height="34" /><img src="/assets/cliparts/spark.svg" alt="" width="26" height="26" /><img src="/assets/cliparts/code.svg" alt="" width="30" height="30" /></div>
     <a class="footer-brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
       <span><strong>JEFFERSON LIBRADILLA BLOG</strong><small>BSIT · FIELD NOTES 2026—27</small></span>

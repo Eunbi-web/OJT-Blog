@@ -64,6 +64,53 @@
     });
   }
 
+  /* Sliding pill indicator for the top navigation */
+  const pillNav = document.querySelector(".pill-nav");
+  const navIndicator = pillNav?.querySelector(".nav-indicator");
+  if (pillNav && navIndicator) {
+    const navLinks = Array.from(pillNav.querySelectorAll("a"));
+    const activeLink = pillNav.querySelector("a.active") || navLinks[0];
+    let currentHot = null;
+    const moveIndicator = (link) => {
+      const navRect = pillNav.getBoundingClientRect();
+      const linkRect = link.getBoundingClientRect();
+      navIndicator.style.left = `${linkRect.left - navRect.left}px`;
+      navIndicator.style.width = `${linkRect.width}px`;
+      navIndicator.style.opacity = "1";
+    };
+    const setHot = (link) => {
+      if (currentHot) currentHot.classList.remove("is-hot");
+      currentHot = link && link !== activeLink ? link : null;
+      if (currentHot) currentHot.classList.add("is-hot");
+      moveIndicator(link || activeLink);
+    };
+    const resetIndicator = () => setHot(null);
+    navLinks.forEach((link) => {
+      link.addEventListener("pointerenter", () => setHot(link));
+      link.addEventListener("focus", () => setHot(link));
+    });
+    pillNav.addEventListener("pointerleave", resetIndicator);
+    pillNav.addEventListener("focusout", () => {
+      window.setTimeout(() => {
+        if (!pillNav.contains(document.activeElement)) resetIndicator();
+      }, 0);
+    });
+    const initIndicator = () => {
+      navIndicator.style.transition = "none";
+      moveIndicator(activeLink);
+      window.requestAnimationFrame(() => {
+        navIndicator.style.transition = "";
+        window.requestAnimationFrame(() => {
+          const r = activeLink.getBoundingClientRect();
+          navIndicator.style.width = `${r.width}px`;
+        });
+      });
+    };
+    initIndicator();
+    window.addEventListener("resize", () => moveIndicator(currentHot || activeLink));
+    if (document.fonts?.ready) document.fonts.ready.then(() => moveIndicator(currentHot || activeLink));
+  }
+
   /* Mobile navigation toggle */
   const menuToggle = document.querySelector(".menu-toggle");
   const siteNav = document.getElementById("site-nav");

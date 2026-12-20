@@ -9,7 +9,7 @@
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=Shrikhand&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script src="/app.js" defer></script>
 </head>
@@ -18,10 +18,11 @@
   <header class="topbar" id="top">
     <a class="brand" href="index.html" aria-label="Jefferson Libradilla Blog, home">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
-      <span class="brand-copy"><strong>JEFFERSON LIBRADILLA</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
+      <span class="brand-copy"><strong>Jefferson Libradilla</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+    <nav class="main-nav pill-nav" id="site-nav" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
       <a href="index.html">Home</a>
       <a href="about.html">About me</a>
       <a href="cv.html">My CV</a>
@@ -31,7 +32,10 @@
       <a href="next.html">Next</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="nav-cta" href="checklist.html"><span class="nav-cta-dot"></span> Prep checklist</a>
+    <a class="user-chip" href="about.html" aria-label="About Jefferson Libradilla">
+      <span class="user-avatar" aria-hidden="true">JL</span>
+      <span class="user-meta"><small>BSIT · Year 4</small><b>Jefferson</b></span>
+    </a>
   </header>
 
   <main id="main">
@@ -40,6 +44,7 @@
         <p class="kicker"><span class="kicker-line"></span> 05 — ENTRIES</p>
         <h1 id="entries-title">Getting ready,<br /><em>week by week.</em></h1>
         <p class="page-hero-intro">A record from enrollment to the start of the practicum. Open any week below to see what happened, what I worked on, and what comes next.</p>
+        <div class="clipart-ribbon" aria-hidden="true"><img src="/assets/cliparts/calendar.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/notebook.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/camera.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/book.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/spark.svg" alt="" width="40" height="40" loading="lazy" /></div>
         <div class="page-jump">
           <a href="#timeline">Milestones</a>
           <a href="#weeks">Weeks 1–14</a>
@@ -47,6 +52,7 @@
         </div>
       </div>
       <aside class="page-hero-card">
+        <img class="clipart-badge" src="/assets/cliparts/calendar.svg" alt="" aria-hidden="true" />
         <span class="status-label"><span class="pulse-dot"></span> CURRENT WEEK</span>
         <strong>Week 5 · Dec 14–20</strong>
         <p>Host agency confirmed: <b>DEPDev Regional Office IX</b>, formerly NEDA. Expected start: <b>04 January 2027</b>.</p>
@@ -55,7 +61,7 @@
 
     <section class="section-wrap section-space" id="timeline" aria-labelledby="timeline-title">
       <div class="section-heading">
-        <div><p class="section-kicker">01 — THE JOURNAL</p><h2 id="timeline-title">Getting ready,<br /><em>one step at a time.</em></h2></div>
+        <div><p class="section-kicker">01 — THE JOURNAL</p><h2 id="timeline-title">Getting ready,<br /><em>one step at a time.</em></h2><img class="heading-clipart" src="/assets/cliparts/calendar.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">A short log from enrollment to the day I begin. I’ll add new notes as the experience unfolds.</p>
       </div>
       <div class="timeline">
@@ -89,7 +95,7 @@
 
     <section class="weeks-section section-wrap section-space" id="weeks" aria-labelledby="weeks-title">
       <div class="section-heading">
-        <div><p class="section-kicker">02 — WEEKLY RECORDS</p><h2 id="weeks-title">Weeks 1 to 14,<br /><em>open for a read.</em></h2></div>
+        <div><p class="section-kicker">02 — WEEKLY RECORDS</p><h2 id="weeks-title">Weeks 1 to 14,<br /><em>open for a read.</em></h2><img class="heading-clipart" src="/assets/cliparts/book.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">Select a week to expand the record. Weeks without confirmed activities are marked as upcoming—nothing is invented.</p>
       </div>
       <div class="week-list">
@@ -178,7 +184,7 @@
 
     <section class="photos section-wrap section-space" id="gallery" aria-labelledby="photos-title">
       <div class="section-heading photos-heading">
-        <div><p class="section-kicker">03 — A SPACE FOR THE NEXT NOTES</p><h2 id="photos-title">The story keeps <em>unfolding.</em></h2></div>
+        <div><p class="section-kicker">03 — A SPACE FOR THE NEXT NOTES</p><h2 id="photos-title">The story keeps <em>unfolding.</em></h2><img class="heading-clipart" src="/assets/cliparts/camera.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">Add your own snapshots whenever you’re ready—preparation, first-day moments, or the little things in between.</p>
       </div>
       <div class="photo-grid">
@@ -190,6 +196,7 @@
   </main>
 
   <footer class="footer">
+    <div class="footer-art" aria-hidden="true"><img src="/assets/cliparts/chip.svg" alt="" width="34" height="34" /><img src="/assets/cliparts/spark.svg" alt="" width="26" height="26" /><img src="/assets/cliparts/code.svg" alt="" width="30" height="30" /></div>
     <a class="footer-brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
       <span><strong>JEFFERSON LIBRADILLA BLOG</strong><small>BSIT · FIELD NOTES 2026—27</small></span>

@@ -9,7 +9,7 @@
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=Shrikhand&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script src="/app.js" defer></script>
 </head>
@@ -18,10 +18,11 @@
   <header class="topbar" id="top">
     <a class="brand" href="index.html" aria-label="Jefferson Libradilla Blog, home">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
-      <span class="brand-copy"><strong>JEFFERSON LIBRADILLA</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
+      <span class="brand-copy"><strong>Jefferson Libradilla</strong><small>BLOG · FIELD NOTES 2026—27</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+    <nav class="main-nav pill-nav" id="site-nav" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
       <a href="index.html">Home</a>
       <a href="about.html">About me</a>
       <a href="cv.html">My CV</a>
@@ -31,7 +32,10 @@
       <a href="next.html" class="active" aria-current="page">Next</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="nav-cta" href="entries.html"><span class="nav-cta-dot"></span> Read entries</a>
+    <a class="user-chip" href="about.html" aria-label="About Jefferson Libradilla">
+      <span class="user-avatar" aria-hidden="true">JL</span>
+      <span class="user-meta"><small>BSIT · Year 4</small><b>Jefferson</b></span>
+    </a>
   </header>
 
   <main id="main">
@@ -40,8 +44,10 @@
         <p class="kicker"><span class="kicker-line"></span> 07 — NEXT</p>
         <h1 id="next-title">A new chapter<br /><em>awaits.</em></h1>
         <p class="page-hero-intro">The practicum is expected to begin on January 4, 2027. The placement details will be added when they’re official.</p>
+        <div class="clipart-ribbon" aria-hidden="true"><img src="/assets/cliparts/rocket.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/compass.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/spark.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/calendar.svg" alt="" width="40" height="40" loading="lazy" /><img src="/assets/cliparts/flag.svg" alt="" width="40" height="40" loading="lazy" /></div>
       </div>
       <aside class="page-hero-card">
+        <img class="clipart-badge" src="/assets/cliparts/rocket.svg" alt="" aria-hidden="true" />
         <span class="status-label"><span class="pulse-dot"></span> NEXT UP · EXPECTED</span>
         <strong>04 January 2027</strong>
         <p>First day of practicum · DEPDev Regional Office IX (formerly NEDA).</p>
@@ -50,7 +56,7 @@
 
     <section class="section-wrap section-space" aria-labelledby="hopes-title">
       <div class="section-heading">
-        <div><p class="section-kicker">WHAT I HOPE FOR</p><h2 id="hopes-title">Ready to learn<br />by <em>doing.</em></h2></div>
+        <div><p class="section-kicker">WHAT I HOPE FOR</p><h2 id="hopes-title">Ready to learn<br />by <em>doing.</em></h2><img class="heading-clipart" src="/assets/cliparts/rocket.svg" alt="" aria-hidden="true" /></div>
         <p class="section-aside">These are hopes, not claims—things I’d like to take from the practicum.</p>
       </div>
       <div class="hope-grid">
@@ -67,13 +73,14 @@
       <div class="countdown">
         <div class="countdown-label"><span class="pulse-dot"></span> NEXT UP · EXPECTED</div>
         <div class="countdown-date" aria-hidden="true"><span>JAN</span><b>04</b><span>2027</span></div>
-        <div class="countdown-copy"><p class="section-kicker">A NEW CHAPTER AWAITS</p><h2>Ready to learn<br />by <em>doing.</em></h2><p>The practicum is expected to begin on January 4, 2027 at <b>DEPDev Regional Office IX</b>, formerly NEDA. Department and role details will be added once finalized.</p></div>
+        <div class="countdown-copy"><p class="section-kicker">A NEW CHAPTER AWAITS</p><h2>Ready to learn<br />by <em>doing.</em></h2><img class="heading-clipart" src="/assets/cliparts/spark.svg" alt="" aria-hidden="true" /><p>The practicum is expected to begin on January 4, 2027 at <b>DEPDev Regional Office IX</b>, formerly NEDA. Department and role details will be added once finalized.</p></div>
         <a class="back-top" href="#top" aria-label="Back to top">↑<span>BACK TO<br />TOP</span></a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
+    <div class="footer-art" aria-hidden="true"><img src="/assets/cliparts/chip.svg" alt="" width="34" height="34" /><img src="/assets/cliparts/spark.svg" alt="" width="26" height="26" /><img src="/assets/cliparts/code.svg" alt="" width="30" height="30" /></div>
     <a class="footer-brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><span>JL</span><i></i></span>
       <span><strong>JEFFERSON LIBRADILLA BLOG</strong><small>BSIT · FIELD NOTES 2026—27</small></span>
