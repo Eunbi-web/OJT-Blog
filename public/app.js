@@ -64,14 +64,6 @@
     });
   }
 
-  /* Header gains a soft backdrop once the page scrolls */
-  const headerBar = document.querySelector(".topbar");
-  if (headerBar) {
-    const syncHeader = () => headerBar.classList.toggle("is-scrolled", window.scrollY > 8);
-    syncHeader();
-    window.addEventListener("scroll", syncHeader, { passive: true });
-  }
-
   /* Sliding pill indicator — animates on navigation click only */
   const pillNav = document.querySelector(".pill-nav");
   const navIndicator = pillNav?.querySelector(".nav-indicator");
@@ -93,8 +85,8 @@
       moveIndicator(link || activeLink);
     };
     const centerActiveOnMobile = () => {
+      const target = currentHot || activeLink;
       if (pillNav.scrollWidth > pillNav.clientWidth + 4) {
-        const target = currentHot || activeLink;
         pillNav.scrollLeft = Math.max(0, target.offsetLeft - (pillNav.clientWidth - target.offsetWidth) / 2);
       }
       moveIndicator(target);
