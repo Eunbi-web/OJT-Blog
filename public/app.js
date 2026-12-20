@@ -64,7 +64,15 @@
     });
   }
 
-  /* Sliding pill indicator for the top navigation */
+  /* Header gains a soft backdrop once the page scrolls */
+  const headerBar = document.querySelector(".topbar");
+  if (headerBar) {
+    const syncHeader = () => headerBar.classList.toggle("is-scrolled", window.scrollY > 8);
+    syncHeader();
+    window.addEventListener("scroll", syncHeader, { passive: true });
+  }
+
+  /* Sliding pill indicator — animates on navigation click only */
   const pillNav = document.querySelector(".pill-nav");
   const navIndicator = pillNav?.querySelector(".nav-indicator");
   if (pillNav && navIndicator) {
@@ -74,7 +82,7 @@
     const moveIndicator = (link) => {
       const navRect = pillNav.getBoundingClientRect();
       const linkRect = link.getBoundingClientRect();
-      navIndicator.style.left = `${linkRect.left - navRect.left}px`;
+      navIndicator.style.left = `${linkRect.left - navRect.left + pillNav.scrollLeft}px`;
       navIndicator.style.width = `${linkRect.width}px`;
       navIndicator.style.opacity = "1";
     };
@@ -84,20 +92,34 @@
       if (currentHot) currentHot.classList.add("is-hot");
       moveIndicator(link || activeLink);
     };
-    const resetIndicator = () => setHot(null);
+    const centerActiveOnMobile = () => {
+      if (pillNav.scrollWidth > pillNav.clientWidth + 4) {
+        const target = currentHot || activeLink;
+        pillNav.scrollLeft = Math.max(0, target.offsetLeft - (pillNav.clientWidth - target.offsetWidth) / 2);
+      }
+      moveIndicator(target);
+    };
     navLinks.forEach((link) => {
-      link.addEventListener("pointerenter", () => setHot(link));
-      link.addEventListener("focus", () => setHot(link));
-    });
-    pillNav.addEventListener("pointerleave", resetIndicator);
-    pillNav.addEventListener("focusout", () => {
-      window.setTimeout(() => {
-        if (!pillNav.contains(document.activeElement)) resetIndicator();
-      }, 0);
+      link.addEventListener("click", (event) => {
+        if (link === activeLink) return;
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        const isMobile = window.matchMedia("(max-width: 1200px)").matches;
+        if (isMobile) {
+          window.location.href = link.href;
+          return;
+        }
+        setHot(link);
+        const destination = link.href;
+        window.setTimeout(() => {
+          window.location.href = destination;
+        }, 420);
+      });
     });
     const initIndicator = () => {
       navIndicator.style.transition = "none";
       moveIndicator(activeLink);
+      centerActiveOnMobile();
       window.requestAnimationFrame(() => {
         navIndicator.style.transition = "";
         window.requestAnimationFrame(() => {
@@ -107,8 +129,16 @@
       });
     };
     initIndicator();
-    window.addEventListener("resize", () => moveIndicator(currentHot || activeLink));
-    if (document.fonts?.ready) document.fonts.ready.then(() => moveIndicator(currentHot || activeLink));
+    window.addEventListener("resize", () => {
+      moveIndicator(currentHot || activeLink);
+      centerActiveOnMobile();
+    });
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(() => {
+        moveIndicator(currentHot || activeLink);
+        centerActiveOnMobile();
+      });
+    }
   }
 
   /* Mobile navigation toggle */
